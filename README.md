@@ -1,1 +1,1 @@
-# netflix-landing-page
+# net-landing-page-demo
