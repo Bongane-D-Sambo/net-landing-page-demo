@@ -24,7 +24,7 @@
     <header>
         <section class="t-header">
             <img src="resources/logo.svg" alt="Netflix logo">
-            <button>Sign In</button>
+            <button type="button" disabled>Sign In</button>
         </section>
 
         <h1>Unlimited movies, TV <br />shows, and more</h1>
@@ -32,8 +32,8 @@
         <p>Ready to watch? Enter your email to create or restart your membership.</p>
 
         <section class="b-header">
-            <input type="email" id="email" placeholder="Email address">
-            <button>
+            <input type="text" id="email" placeholder="Email input disabled demo only" disabled>
+            <button type="button" disabled>
                 Get Started  >
             </button>
         </section>
@@ -163,12 +163,12 @@
                         <input type="checkbox" id="first">
                         <label for="first">How much does netflix cost?</label>
                         <div class="faq-content">
-                        <p>Watch Netflix on your smartphone, tablet, Smart TV, laptop, or streaming device, all for one fixed monthly fee. Plans range from R 59 to R 229/month.</p>
+                        <p>Watch Net on your smartphone, tablet, Smart TV, laptop, or streaming device, all for one fixed monthly fee. Plans range from R 59 to R 229/month.</p>
                         </div>                
                     </li>
 
                     <li>
-                        <input type="checkbox" id="second">
+                        <input type="checkbox" id="second" disabled>
                         <label for="second">How do I cancel?</label>
                         <div class="faq-content">
                         <p>Netflix is flexible. You can easily cancel your account online in two clicks. There are no cancellation fees – start or stop your account anytime.</p>
@@ -176,11 +176,11 @@
                     </li>
 
                     <li>
-                        <input type="checkbox" id="third">
+                        <input type="checkbox" id="third" disabled>
                         <label for="third">where can I watch?</label>
                         <div class="faq-content">
                             <p>
-                            Watch anywhere, anytime. Sign in with your Netflix account to watch instantly on the web at netflix.com from your personal computer or on any internet-connected device that offers the Netflix app, including smart TVs, smartphones, tablets, streaming media players and game consoles.<br /><br />
+                            Watch anywhere, anytime. Sign in with your Net account to watch instantly on the web at netflix.com from your personal computer or on any internet-connected device that offers the Netflix app, including smart TVs, smartphones, tablets, streaming media players and game consoles.<br /><br />
                             You can also download your favorite shows with the iOS or Android app. Use downloads to watch while you're on the go and without an internet connection. Take Netflix with you anywhere.
                             </p>
                         </div>
@@ -189,12 +189,12 @@
             </article>
             
             <!-- second email form -->
-            <form class="form-email">
+            <form onsubmit="return false;" class="form-email">
                 <small>Ready to watch? Enter your email to create or restart your membership.</small>
 
                 <section class="b-header">
-                    <input type="email" id="email" placeholder="Email address">
-                    <button>
+                    <input type="text" id="email" placeholder="Email input disabled demo only" disabled>
+                    <button type="button" disabled>
                         Get Started  >
                     </button>
                 </section>
@@ -246,7 +246,7 @@
         <div class="faq-section language-d">
             <ul class="faq">
                 <li>
-                    <input type="checkbox" id="fourth">
+                    <input type="checkbox" id="fourth" disabled>
                     <label for="fourth"><span><img src="./resources/translate_icon.png" alt="translate image-icon" style="width: 15px; height: 15px;"></span>English</label>
                     
                     <div class="faq-content">
@@ -256,7 +256,7 @@
             </ul>
         </div>
         <div id="za-signature">
-            <h4>Zaio Netflix South Africa</h4>
+            <h4>Zaio Net South Africa</h4>
         </div>
 
     </footer>
